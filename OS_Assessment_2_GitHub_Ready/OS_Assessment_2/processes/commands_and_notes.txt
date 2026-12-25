@@ -1,0 +1,27 @@
+Process monitoring and job-control commands practised
+
+Process inspection:
+  ps
+  ps -ef | head -n 15
+  top
+
+Shell job control:
+  sleep 300
+  jobs
+  Ctrl+Z
+  bg %2
+  fg %2
+  sleep 500 &
+  jobs -l
+  kill <PID>
+  kill -KILL %1
+
+Notes:
+- ps displays process information.
+- top provides a live process and resource-usage view (press q to quit).
+- Ctrl+Z suspends the foreground job.
+- jobs lists jobs belonging to the current shell.
+- bg resumes a suspended job in the background.
+- fg resumes a job in the foreground.
+- kill sends a signal to a process or shell job.
+- Process IDs and job numbers vary between sessions; use the values shown by your own terminal.

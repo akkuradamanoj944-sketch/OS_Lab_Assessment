@@ -1,0 +1,27 @@
+Operating Systems Assessment 2 - command summary
+
+File permissions:
+  umask
+  touch permissions/umask_test.txt
+  mkdir permissions/umask_test_dir
+  ls -l permissions/umask_test.txt
+  ls -ld permissions/umask_test_dir
+  chmod
+
+Process monitoring:
+  ps
+  ps -ef | head -n 15
+  top
+
+Job control:
+  jobs
+  bg
+  fg
+  kill
+
+Shell scripting:
+  nano scripts/file_manager.sh
+  chmod +x scripts/file_manager.sh
+  ./scripts/file_manager.sh
+  ls -l scripts/file_manager.sh
+  cat scripts/file_manager.sh
