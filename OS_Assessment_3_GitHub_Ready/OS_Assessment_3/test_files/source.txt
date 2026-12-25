@@ -1,0 +1,2 @@
+Hello! This is OS Assessment 3.
+This file demonstrates open, read, write and close system calls.
