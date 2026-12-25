@@ -1,0 +1,2 @@
+Example system information captured during the practical.
+Commands used: date, whoami, echo.

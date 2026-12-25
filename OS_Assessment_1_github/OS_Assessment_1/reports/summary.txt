@@ -1,0 +1,3 @@
+Operating Systems Assessment 1
+Practised Linux navigation, file and directory management, text processing,
+system information commands, redirection, and pipelines.

@@ -1,0 +1,5 @@
+./documents/linux_notes.txt
+./documents/notes.txt
+./reports/linux_commands.txt
+./reports/summary.txt
+./reports/system_info.txt

@@ -1,0 +1,5 @@
+Navigation: pwd, cd, ls, ls -l, ls -la, ls -R
+File and directory management: mkdir, mkdir -p, touch, cp, mv, rm, rmdir
+Text: echo, cat, head, tail, more, wc, sort, grep, find
+System: date, cal, who, whoami, history
+Redirection and pipelines: >, >>, |
